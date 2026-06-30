@@ -57,7 +57,7 @@ A análise utiliza uma base de dados simulada com registros de **2024 a 2026**. 
 
 
 #### Fluxo Diário e Risco (Página 2)
-![Fluxo Diário e Risco](substitua_pelo_caminho_da_imagem_2.png)
+![Fluxo Diário e Risco](/imagens/FluxoDiarioEClassificacaoDeRisco.jpg)
 
 ---
 
