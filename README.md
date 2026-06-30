@@ -1,141 +1,69 @@
-Dashboard Gerencial de Obstetrícia Hospitalar
-Objetivo
-Este projeto apresenta um dashboard desenvolvido no Power BI para análise dos atendimentos realizados em um setor de Obstetrícia Hospitalar.
-O painel foi desenvolvido com o objetivo de transformar dados operacionais em indicadores gerenciais que auxiliam a coordenação hospitalar na tomada de decisões.
-________________________________________
-Problema de Negócio
-Em muitos hospitais, as informações referentes aos atendimentos obstétricos encontram-se distribuídas em planilhas ou sistemas operacionais, dificultando o acompanhamento dos indicadores assistenciais.
-Este dashboard centraliza essas informações em uma única visão analítica, permitindo monitorar:
-•	quantidade de atendimentos; 
-•	distribuição dos procedimentos realizados; 
-•	classificação de risco; 
-•	perfil das pacientes; 
-•	evolução mensal dos atendimentos; 
-•	fluxo diário de pacientes. 
-________________________________________
-Base de Dados
-A base utilizada contém informações simuladas referentes ao período de 2024 a 2026.
-As principais variáveis analisadas são:
-Campo	Descrição
-Idade do paciente	Idade da paciente atendida
-Ano/Mês	Competência do atendimento
-Sexo de nascimento	Sexo registrado
-Tipo de procedimento	Parto Normal, Cesárea, Aborto ou AMIU
-Classificação de Risco	Manchester
-CID	Diagnóstico
-Unidade de Saúde	Local do atendimento
-Profissional Responsável	Responsável pelo procedimento
-________________________________________
-Ferramentas Utilizadas
-•	Microsoft Excel 
-•	Power BI Desktop 
-•	Power Query 
-•	DAX 
-________________________________________
-Objetivos do Dashboard
-O painel responde perguntas importantes para a gestão hospitalar.
-Quantos atendimentos foram realizados?
-Representado pelo indicador:
-Total de Atendimentos
-Permite acompanhar o volume assistencial do período.
-________________________________________
-Quantos partos normais ocorreram?
-Indicador:
-Partos Normais
-Auxilia na avaliação das práticas obstétricas.
-________________________________________
-Quantas cesarianas foram realizadas?
-Indicador:
-Partos Cesarianos
-Permite acompanhar a frequência deste procedimento.
-________________________________________
-Quantos casos de aborto e AMIU ocorreram?
-Esses indicadores auxiliam no planejamento de recursos e acompanhamento epidemiológico.
-________________________________________
-Qual o perfil das pacientes?
-O gráfico de faixa etária apresenta a distribuição entre:
-•	maiores de idade 
-•	menores de idade 
-Permitindo identificar grupos prioritários.
-________________________________________
-Como os atendimentos evoluíram ao longo dos meses?
-O gráfico mensal permite observar tendências de crescimento ou redução da demanda.
-________________________________________
-Como os procedimentos estão distribuídos?
-O gráfico "Atendimento por Procedimento" demonstra o comportamento mensal de:
-•	Parto Normal 
-•	Cesariana 
-•	Aborto 
-•	AMIU 
-Facilitando comparações entre períodos.
-________________________________________
-Como está a Classificação de Risco?
-O painel utiliza a Classificação de Risco de Manchester para demonstrar a distribuição dos pacientes entre as categorias cadastradas na base de dados.
-Esse indicador auxilia na análise do perfil clínico dos atendimentos.
-________________________________________
-Fluxo Diário
-O gráfico diário permite identificar dias com maior demanda.
-Essas informações podem auxiliar no dimensionamento de equipes e organização da escala de trabalho.
-________________________________________
-KPIs Disponíveis
-O dashboard apresenta os seguintes indicadores:
-•	Total de Atendimentos 
-•	Partos Normais 
-•	Partos Cesarianos 
-•	Abortos 
-•	AMIU 
-•	Pacientes Maiores de Idade 
-•	Pacientes Menores de Idade 
-________________________________________
-Filtros
-O painel possui filtros por:
-•	Ano 
-•	Mês 
-Permitindo análises específicas de cada período.
-________________________________________
-Estrutura do Dashboard
-Página 1
-Visão Mensal e Perfil dos Atendimentos
-Apresenta uma visão geral dos indicadores assistenciais, evolução mensal dos atendimentos e distribuição por procedimento.
-Inclui:
-•	KPIs 
-•	Evolução Mensal 
-•	Procedimentos 
-•	Faixa Etária 
-•	Evolução Anual 
-________________________________________
-Página 2
-Fluxo Diário e Classificação de Risco
-Destinada ao acompanhamento operacional.
-Inclui:
-•	Classificação de Manchester 
-•	Fluxo Diário 
-•	Faixa Etária 
-•	Filtro temporal 
-________________________________________
-Possíveis Aplicações
-Este dashboard pode ser utilizado por:
-•	Coordenação da Obstetrícia 
-•	Direção Hospitalar 
-•	Núcleo de Qualidade 
-•	Comissão de Indicadores 
-•	Núcleo de Segurança do Paciente 
-•	Analistas de Dados em Saúde 
-________________________________________
-Competências Demonstradas
-Durante o desenvolvimento deste projeto foram aplicados conhecimentos em:
-•	Modelagem de dados 
-•	Limpeza e transformação de dados (Power Query) 
-•	Criação de indicadores utilizando DAX 
-•	Visualização de dados 
-•	Storytelling com dados 
-•	Desenvolvimento de dashboards gerenciais 
-•	Análise de indicadores hospitalares 
-________________________________________
-Capturas de Tela
-Aqui você insere as imagens do dashboard.
-Dashboard Geral
-Fluxo Diário e Classificação de Risco
-________________________________________
-Considerações
-Este projeto foi desenvolvido para fins de estudo e demonstração de competências em Business Intelligence aplicadas à área da saúde. Os dados utilizados são fictícios e têm caráter exclusivamente educacional.
+# 🏥 Dashboard Gerencial de Obstetrícia Hospitalar
+
+## 📌 Objetivo
+Este projeto apresenta um dashboard desenvolvido no Power BI para análise analítica e gerencial dos atendimentos realizados em um setor de Obstetrícia Hospitalar. O painel transforma dados operacionais brutos em indicadores estratégicos para auxiliar a coordenação e a direção hospitalar na tomada de decisões rápidas e baseadas em evidências.
+
+---
+
+## 💼 O Problema de Negócio
+Em muitos cenários hospitalares, as informações de atendimentos obstétricos ficam fragmentadas em sistemas operacionais ou planilhas isoladas, dificultando o acompanhamento dos indicadores assistenciais. 
+
+Este dashboard centraliza essas informações em uma única visão integrada para monitorar:
+* **Volume assistencial:** Quantidade total de atendimentos.
+* **Perfil das pacientes:** Distribuição por gênero e faixa etária (maiores e menores de idade).
+* **Procedimentos:** Distribuição de partos normais, cesarianas, abortos e AMIU.
+* **Triagem clínica:** Classificação de Risco pelo Protocolo de Manchester.
+* **Sazonalidade:** Evolução mensal e fluxo diário de pacientes para dimensionamento de equipes.
+
+---
+
+## 🛠️ Tecnologias e Ferramentas Utilizadas
+* **Microsoft Excel:** Armazenamento inicial dos dados simulados.
+* **Power BI Desktop:** Modelagem de dados e construção dos relatórios visuais.
+* **Power Query:** Limpeza, tratamento e transformação das variáveis.
+* **Linguagem DAX:** Criação de medidas calculadas e segmentação automatizada de faixas etárias.
+
+---
+
+## 📊 Estrutura do Dashboard
+O relatório foi dividido em duas páginas estratégicas para facilitar a navegação:
+
+### 📑 Página 1: Visão Mensal e Perfil dos Atendimentos
+Focada em indicadores macro e comportamento temporal.
+* **KPIs Principais:** Total de atendimentos (500), maiores de idade (384) e menores de 18 anos (116).
+* **Análise Volumétrica:** Volume de Partos Normais (196) vs. Partos Cesarianos (170).
+* **Segmentação Etária:** Gráfico de rosca evidenciando que menores de idade representam 23,2% do histórico.
+* **Insight de Sazonalidade:** Identificação de picos notáveis de atendimentos de menores de idade nos meses de Janeiro e Junho.
+
+### 📑 Página 2: Fluxo Diário e Classificação de Risco
+Voltada ao acompanhamento operacional e dimensionamento de escalas.
+* **Gráfico de Fluxo Diário:** Identificação dos dias da semana com maior gargalo e demanda de pacientes.
+* **Gráfico Manchester:** Distribuição dos pacientes por gravidade clínica do atendimento.
+
+---
+
+## 🧪 Base de Dados
+A análise utiliza uma base de dados simulada com registros de **2024 a 2026**. As principais variáveis tratadas incluem:
+* Idade e sexo de nascimento da paciente.
+* Tipo de procedimento (Parto Normal, Cesárea, Aborto ou AMIU).
+* Classificação de Risco Manchester e Código CID.
+* Unidade de Saúde e Profissional Responsável.
+
+---
+
+## 📸 Capturas de Tela do Projeto
+
+#### Visão Geral e Perfil (Página 1)
+![Dashboard Geral](substitua_pelo_caminho_da_imagem_1.png)
+
+#### Fluxo Diário e Risco (Página 2)
+![Fluxo Diário e Risco](substitua_pelo_caminho_da_imagem_2.png)
+
+---
+
+## 🔗 Link do Painel Interativo
+Você pode navegar pelo dashboard publicado e testar os filtros dinâmicos acessando o link abaixo:
+👉 [Acesse o Dashboard no Power BI Web] (https://app.powerbi.com/view?r=eyJrIjoiMDUwZTU0MmUtZGUyNC00ZTQ0LTllNzEtZmE2MjdlMGI1YjI0IiwidCI6IjI1NDEyMGU3LTIwMTYtNDQxYy05ZmMyLWNlYWJlMGE2N2EzYSJ9)
+
+---
+*Nota: Este projeto foi desenvolvido exclusivamente para fins de estudo e demonstração de competências em Business Intelligence aplicadas à área da saúde. Os dados são fictícios.*
