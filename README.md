@@ -52,9 +52,9 @@ A análise utiliza uma base de dados simulada com registros de **2024 a 2026**. 
 ---
 
 ## 📸 Capturas de Tela do Projeto
+#### Painel de Controle Analítico
+![Dashboard Assistencial](imagens/Dashboard%20Assistencial%20–%20Obstetrícia%20Hospitalar.jpg)
 
-#### Visão Geral e Perfil (Página 1)
-![Dashboard Geral](substitua_pelo_caminho_da_imagem_1.png)
 
 #### Fluxo Diário e Risco (Página 2)
 ![Fluxo Diário e Risco](substitua_pelo_caminho_da_imagem_2.png)
